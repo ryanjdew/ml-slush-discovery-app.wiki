@@ -1,4 +1,4 @@
-Currently in the dev branch of the ml-slush-discovery-app there is the addition of the RegisteredComponents service. It is intended as simple way to add to extend the application. You can create an angular component as the guide at https://docs.angularjs.org/guide/component outlines. Using angular.run you can then call RegisteredComponents.registerComponent as shown below to signify how your angular component should be called. 
+Currently in the dev branch of the ml-slush-discovery-app there is the addition of the RegisteredComponents service. It is intended as simple way to add to extend the application. You can create an angular component as the guide at https://docs.angularjs.org/guide/component outlines and be sure to add it to the app.components angular module. Using angular.run you can then call RegisteredComponents.registerComponent as shown below to signify how your angular component should be called. 
 
 The options that you want to pass to RegisteredComponents.registerComponent are as stated below:
 
